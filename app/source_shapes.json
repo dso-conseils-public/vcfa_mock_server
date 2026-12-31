@@ -1,0 +1,636 @@
+{
+  "catalog": {
+    "api_export": {
+      "sample_count": 58,
+      "fields": {
+        "createdAt": [
+          "string"
+        ],
+        "createdBy": [
+          "string"
+        ],
+        "description": [
+          "string"
+        ],
+        "externalId": [
+          "string"
+        ],
+        "iconId": [
+          "string"
+        ],
+        "id": [
+          "string"
+        ],
+        "lastUpdatedAt": [
+          "string"
+        ],
+        "lastUpdatedBy": [
+          "string"
+        ],
+        "name": [
+          "string"
+        ],
+        "projectIds": [
+          "array"
+        ],
+        "schema": [
+          "object"
+        ],
+        "type": [
+          "object"
+        ]
+      }
+    }
+  },
+  "deployments": {
+    "api_export": {
+      "sample_count": 420,
+      "fields": {
+        "blueprintId": [
+          "string"
+        ],
+        "blueprintVersion": [
+          "string"
+        ],
+        "catalogItemId": [
+          "string"
+        ],
+        "catalogItemVersion": [
+          "string"
+        ],
+        "createdAt": [
+          "string"
+        ],
+        "createdBy": [
+          "string"
+        ],
+        "description": [
+          "string"
+        ],
+        "iconId": [
+          "string"
+        ],
+        "id": [
+          "string"
+        ],
+        "inputs": [
+          "object"
+        ],
+        "lastUpdatedAt": [
+          "string"
+        ],
+        "lastUpdatedBy": [
+          "string"
+        ],
+        "leaseGracePeriodDays": [
+          "number"
+        ],
+        "name": [
+          "string"
+        ],
+        "orgId": [
+          "string"
+        ],
+        "ownedBy": [
+          "string"
+        ],
+        "ownerType": [
+          "string"
+        ],
+        "projectId": [
+          "string"
+        ],
+        "status": [
+          "string"
+        ]
+      }
+    },
+    "table_export": {
+      "sample_count": 41107,
+      "fields": {
+        "blueprint": [
+          "object"
+        ],
+        "createdAt": [
+          "string"
+        ],
+        "createdBy": [
+          "string"
+        ],
+        "deleted": [
+          "boolean"
+        ],
+        "description": [
+          "null",
+          "string"
+        ],
+        "id": [
+          "string"
+        ],
+        "inputs": [
+          "object"
+        ],
+        "lastRequest": [
+          "object"
+        ],
+        "lastUpdatedAt": [
+          "string"
+        ],
+        "lastUpdatedBy": [
+          "string"
+        ],
+        "leaseExpireAt": [
+          "null",
+          "string"
+        ],
+        "leaseGracePeriodDays": [
+          "number"
+        ],
+        "name": [
+          "string"
+        ],
+        "orgId": [
+          "string"
+        ],
+        "ownedBy": [
+          "string"
+        ],
+        "ownerType": [
+          "string"
+        ],
+        "project": [
+          "object"
+        ],
+        "resources": [
+          "array"
+        ],
+        "status": [
+          "string"
+        ]
+      }
+    }
+  },
+  "projects": {
+    "api_export": {
+      "sample_count": 6,
+      "fields": {
+        "administrators": [
+          "array"
+        ],
+        "constraints": [
+          "object"
+        ],
+        "description": [
+          "string"
+        ],
+        "id": [
+          "string"
+        ],
+        "members": [
+          "array"
+        ],
+        "name": [
+          "string"
+        ],
+        "operationTimeout": [
+          "number"
+        ],
+        "orgId": [
+          "string"
+        ],
+        "properties": [
+          "object"
+        ],
+        "sharedResources": [
+          "boolean"
+        ],
+        "supervisors": [
+          "array"
+        ],
+        "viewers": [
+          "array"
+        ]
+      }
+    },
+    "table_export": {
+      "sample_count": 2702,
+      "fields": {
+        "administrators": [
+          "array"
+        ],
+        "constraints": [
+          "object"
+        ],
+        "customProperties": [
+          "object"
+        ],
+        "description": [
+          "string"
+        ],
+        "id": [
+          "string"
+        ],
+        "members": [
+          "array"
+        ],
+        "name": [
+          "string"
+        ],
+        "nb_deployments": [
+          "number"
+        ],
+        "operationTimeout": [
+          "number"
+        ],
+        "orgId": [
+          "string"
+        ],
+        "placementPolicy": [
+          "null",
+          "string"
+        ],
+        "sharedResources": [
+          "boolean"
+        ],
+        "supervisors": [
+          "array"
+        ],
+        "viewers": [
+          "array"
+        ],
+        "zones": [
+          "array"
+        ]
+      }
+    }
+  },
+  "cloud_accounts": {
+    "api_export": {
+      "sample_count": 4,
+      "fields": {
+        "cloudAccountProperties": [
+          "object"
+        ],
+        "cloudAccountType": [
+          "string"
+        ],
+        "createdAt": [
+          "string"
+        ],
+        "customProperties": [
+          "object"
+        ],
+        "description": [
+          "string"
+        ],
+        "healthy": [
+          "boolean"
+        ],
+        "id": [
+          "string"
+        ],
+        "name": [
+          "string"
+        ],
+        "orgId": [
+          "string"
+        ],
+        "tags": [
+          "array"
+        ],
+        "updatedAt": [
+          "string"
+        ]
+      }
+    },
+    "table_export": {
+      "sample_count": 35,
+      "fields": {
+        "cloudAccountProperties": [
+          "object"
+        ],
+        "cloudAccountType": [
+          "string"
+        ],
+        "createdAt": [
+          "string"
+        ],
+        "customProperties": [
+          "object"
+        ],
+        "description": [
+          "string"
+        ],
+        "enabledRegionIds": [
+          "array"
+        ],
+        "healthy": [
+          "boolean"
+        ],
+        "id": [
+          "string"
+        ],
+        "name": [
+          "string"
+        ],
+        "orgId": [
+          "string"
+        ],
+        "tags": [
+          "array"
+        ],
+        "updatedAt": [
+          "string"
+        ]
+      }
+    }
+  },
+  "zones": {
+    "api_export": {
+      "sample_count": 7,
+      "fields": {
+        "cloudAccountId": [
+          "string"
+        ],
+        "customProperties": [
+          "object"
+        ],
+        "externalRegionId": [
+          "string"
+        ],
+        "id": [
+          "string"
+        ],
+        "name": [
+          "string"
+        ],
+        "orgId": [
+          "string"
+        ],
+        "placementPolicy": [
+          "string"
+        ],
+        "tags": [
+          "array"
+        ],
+        "tagsToMatch": [
+          "array"
+        ],
+        "updatedAt": [
+          "string"
+        ]
+      }
+    },
+    "table_export": {
+      "sample_count": 32,
+      "fields": {
+        "cloudAccountId": [
+          "string"
+        ],
+        "customProperties": [
+          "object"
+        ],
+        "description": [
+          "null",
+          "string"
+        ],
+        "externalRegionId": [
+          "string"
+        ],
+        "id": [
+          "string"
+        ],
+        "name": [
+          "string"
+        ],
+        "orgId": [
+          "string"
+        ],
+        "placementPolicy": [
+          "string"
+        ],
+        "tags": [
+          "array"
+        ],
+        "tagsToMatch": [
+          "array"
+        ],
+        "updatedAt": [
+          "string"
+        ]
+      }
+    }
+  },
+  "vro_configurations": {
+    "api_export": {
+      "sample_count": 107,
+      "fields": {
+        "category-id": [
+          "string"
+        ],
+        "description": [
+          "string"
+        ],
+        "id": [
+          "string"
+        ],
+        "name": [
+          "string"
+        ],
+        "status": [
+          "number"
+        ],
+        "version": [
+          "string"
+        ]
+      }
+    }
+  },
+  "resources": {
+    "table_export": {
+      "sample_count": 136872,
+      "fields": {
+        "billable": [
+          "boolean"
+        ],
+        "createdAt": [
+          "string"
+        ],
+        "currentRequest": [
+          "object"
+        ],
+        "deleted": [
+          "boolean"
+        ],
+        "deployment": [
+          "object"
+        ],
+        "id": [
+          "string"
+        ],
+        "inprogressRequests": [
+          "object"
+        ],
+        "name": [
+          "string"
+        ],
+        "orgId": [
+          "string"
+        ],
+        "origin": [
+          "string"
+        ],
+        "project": [
+          "object"
+        ],
+        "properties": [
+          "object"
+        ],
+        "state": [
+          "null"
+        ],
+        "syncStatus": [
+          "null",
+          "string"
+        ],
+        "type": [
+          "string"
+        ]
+      }
+    }
+  },
+  "requests": {
+    "table_export": {
+      "sample_count": 414723,
+      "fields": {
+        "actionId": [
+          "null",
+          "string"
+        ],
+        "blueprintId": [
+          "null",
+          "string"
+        ],
+        "cancelable": [
+          "boolean",
+          "null"
+        ],
+        "catalogItemId": [
+          "null",
+          "string"
+        ],
+        "completedTasks": [
+          "number"
+        ],
+        "createdAt": [
+          "string"
+        ],
+        "deleted": [
+          "boolean"
+        ],
+        "deploymentId": [
+          "string"
+        ],
+        "details": [
+          "null",
+          "string"
+        ],
+        "dismissed": [
+          "boolean",
+          "null"
+        ],
+        "id": [
+          "string"
+        ],
+        "inputs": [
+          "object"
+        ],
+        "name": [
+          "string"
+        ],
+        "requestedBy": [
+          "string"
+        ],
+        "resourceIds": [
+          "string"
+        ],
+        "status": [
+          "string"
+        ],
+        "totalTasks": [
+          "number"
+        ],
+        "updatedAt": [
+          "string"
+        ]
+      }
+    }
+  },
+  "inventory": {
+    "table_export": {
+      "sample_count": 4,
+      "fields": {
+        "environment": [
+          "string"
+        ],
+        "nb_deployments": [
+          "number"
+        ],
+        "nb_deployments_failed": [
+          "number"
+        ],
+        "nb_deployments_with_missing": [
+          "number"
+        ],
+        "org_id": [
+          "string"
+        ],
+        "os_distribution": [
+          "array"
+        ],
+        "version": [
+          "string"
+        ]
+      }
+    }
+  },
+  "lcm_environments": {
+    "table_export": {
+      "sample_count": 15,
+      "fields": {
+        "certificates": [
+          "object"
+        ],
+        "environment": [
+          "string"
+        ],
+        "environmentDescription": [
+          "null",
+          "string"
+        ],
+        "environmentHealth": [
+          "null",
+          "object"
+        ],
+        "environmentId": [
+          "string"
+        ],
+        "environmentName": [
+          "string"
+        ],
+        "environmentStatus": [
+          "string"
+        ],
+        "id": [
+          "string"
+        ],
+        "infrastructure": [
+          "object"
+        ],
+        "products": [
+          "array"
+        ]
+      }
+    }
+  }
+}

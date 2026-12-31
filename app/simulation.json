@@ -1,0 +1,64 @@
+{
+  "enabled": true,
+  "poll_seconds": 10,
+  "event_interval_seconds": 120,
+  "pending_seconds": 120,
+  "inprogress_seconds": 300,
+  "failure_percent": 5,
+  "vro_change_interval_seconds": 300,
+  "vro_changes_per_event": 1,
+  "operations": {"create": 60, "update": 30, "delete": 10},
+  "catalogs": [
+    {
+      "id": "linux-rhel", "name": "VM Linux RHEL", "kind": "linux",
+      "create": 20, "update": 20, "delete": 20,
+      "day2": [
+        {"name": "Resize", "effect": "resize", "weight": 70},
+        {"name": "Snapshot", "effect": "snapshot", "weight": 30}
+      ]
+    },
+    {
+      "id": "linux-ubuntu", "name": "VM Linux Ubuntu", "kind": "linux",
+      "create": 20, "update": 20, "delete": 20,
+      "day2": [
+        {"name": "Resize", "effect": "resize", "weight": 60},
+        {"name": "PowerOff", "effect": "power_off", "weight": 20},
+        {"name": "PowerOn", "effect": "power_on", "weight": 20}
+      ]
+    },
+    {
+      "id": "linux-debian", "name": "VM Linux Debian", "kind": "linux",
+      "create": 15, "update": 15, "delete": 15,
+      "day2": [
+        {"name": "Resize", "effect": "resize", "weight": 60},
+        {"name": "PowerOff", "effect": "power_off", "weight": 20},
+        {"name": "PowerOn", "effect": "power_on", "weight": 20}
+      ]
+    },
+    {
+      "id": "windows-2019", "name": "VM Windows 2019", "kind": "windows",
+      "create": 15, "update": 15, "delete": 15,
+      "day2": [
+        {"name": "Resize", "effect": "resize", "weight": 70},
+        {"name": "Snapshot", "effect": "snapshot", "weight": 30}
+      ]
+    },
+    {
+      "id": "windows-2022", "name": "VM Windows 2022", "kind": "windows",
+      "create": 15, "update": 15, "delete": 15,
+      "day2": [
+        {"name": "Resize", "effect": "resize", "weight": 60},
+        {"name": "PowerOff", "effect": "power_off", "weight": 20},
+        {"name": "PowerOn", "effect": "power_on", "weight": 20}
+      ]
+    },
+    {
+      "id": "workflow-xaas", "name": "Workflow XaaS", "kind": "workflow",
+      "create": 15, "update": 15, "delete": 15,
+      "day2": [
+        {"name": "UpdateConfiguration", "effect": "workflow_update", "weight": 50},
+        {"name": "RunWorkflow", "effect": "workflow_execute", "weight": 50}
+      ]
+    }
+  ]
+}
