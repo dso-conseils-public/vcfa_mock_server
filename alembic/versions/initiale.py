@@ -1,13 +1,10 @@
-"""Initial schema of the mock 0.1.0.
-
-Replaces revisions 0001 to 0004: databases on those revisions must be recreated.
-"""
+"""Initial schema of the mock."""
 
 from alembic import op
 import sqlalchemy as sa
 from sqlalchemy.dialects.postgresql import JSONB
 
-revision = "0100_mock_initial"
+revision = "initiale"
 down_revision = None
 branch_labels = None
 depends_on = None
